@@ -12,6 +12,13 @@ This is the equivalent of `std::cout << "Hello, World!" << std::endl;`, or `prin
 
 `python3 gamelang.py fileName.game`
 
-This should run your program. If you get any errors please make sure that your program is exactly the same as what is shown above.
+This should run your program. If you get any errors please make sure that your program is exactly the same as what is shown above. GameLang does not support spaces in print statements at the current time.
 
-The rest of the tutorial will be done soon.
+### Variables
+
+In GL (GameLang), we often need to use a variable, a common thing in programming. To create a declare or define a variable, we use the `is` keyword. Because GL is built on Python, it is dynamically and loosely typed, therefore you can define something that is an integer, and then implicitly convert it to a string. Here's an example of creating a string variable, then printing it out.
+
+    x is "Ello!"
+    print x
+
+The is keyword is a replacement for the = character. 
