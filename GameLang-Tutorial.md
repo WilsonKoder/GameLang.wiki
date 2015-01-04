@@ -22,3 +22,11 @@ In GL (GameLang), we often need to use a variable, a common thing in programming
     print x
 
 The is keyword is a replacement for the = character. 
+
+### Creating a Window
+
+Here is the code that we will use to create our window
+
+`start "WindowName!" 800 600`
+
+This line simply creates a window with a resolution of 800 by 600, and sets the caption to "WindowName!", currently spaces aren't supported in strings. Once we have a window we can do some basic drawing using the draw_image command. 
