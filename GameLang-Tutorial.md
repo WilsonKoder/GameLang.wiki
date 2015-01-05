@@ -29,7 +29,9 @@ Here is the code that we will use to create our window
 
 `start "WindowName!" 800 600`
 
-This line simply creates a window with a resolution of 800 by 600, and sets the caption to "WindowName!", currently spaces aren't supported in strings. Once we have a window we can do some basic drawing using the draw_image command. 
+This line simply creates a window with a resolution of 800 by 600, and sets the caption to "WindowName!", currently spaces aren't supported in strings. Once we have a window we can do some basic drawing using the draw_image command. If you're interested, under the hood all this command does is execute this in Python: 
+
+`window = pygame.display.set_mode((800, 600))`
 
 ### Drawing to Our Window
 
