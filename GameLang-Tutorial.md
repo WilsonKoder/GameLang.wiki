@@ -30,3 +30,7 @@ Here is the code that we will use to create our window
 `start "WindowName!" 800 600`
 
 This line simply creates a window with a resolution of 800 by 600, and sets the caption to "WindowName!", currently spaces aren't supported in strings. Once we have a window we can do some basic drawing using the draw_image command. 
+
+### Drawing to Our Window
+
+This section assumes that you have already created a window. If you haven't created a window yet, and do not know how, please look at the section above. Drawing an image to the window is in beta stages at the moment, but is still possible using the `draw_image` command. `draw_image` takes in 3 parameters, the image path, the X position, and the Y position. Soon these positions will be dynamic, allowing for proper game mechanics. Let's say that we have an image called `player.png`, this image is going to be rendered, at co-ordinates `400, 300`. Here's the code to achieve that: `draw_image ./player.png 400 300`. All file paths in GL, are relative to `gamelang.py`, not the `.game` file. So in that case, `player.png` was in the same directory as `gamelang.py`
